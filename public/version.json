@@ -1,13 +1,14 @@
 {
-    "version":  "1.3.1",
+    "version":  "1.3.2",
     "date":  "2026-12-10",
-    "file":  "VnptHisXml130-Setup-1.3.1.zip",
-    "sha256":  "9D07CD2487674E42EFDEEA4508B8918B0B8498CAF5C5663B6BF46C8D7B6F0CE7",
-    "size":  50367336,
-    "installer":  "VnptHisXml130-Setup-1.3.1.exe",
-    "installerSha256":  "26180405588C01A1A545BC78E5E038B41619E6CDD1DCDCFCB86EF2139933AE06",
+    "file":  "VnptHisXml130-Setup-1.3.2.zip",
+    "sha256":  "B441931D77F43211E47EA3CB3208CE612755C635BBBD8B15C0EDDCA54226C85C",
+    "size":  50368037,
+    "installer":  "VnptHisXml130-Setup-1.3.2.exe",
+    "installerSha256":  "13500467E273102753791A608E4093687B6FC3F0EE9130031874E062339D1DDC",
     "mandatory":  false,
     "notes":  [
-                  "Bản thử nghiệm kiểm tra chức năng tự cập nhật"
+                  "Tự kiểm tra cập nhật lại mỗi 30 phút khi đang mở ứng dụng (Update.CheckIntervalMinutes)",
+                  "Bản đã chọn Để sau không hỏi lại khi kiểm tra định kỳ, chỉ hiện nút Có bản mới"
               ]
 }

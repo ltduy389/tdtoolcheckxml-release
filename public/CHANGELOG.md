@@ -2,6 +2,11 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.3.2 – 2026-12-10
+
+- Tự kiểm tra cập nhật lại mỗi 30 phút khi đang mở ứng dụng (Update.CheckIntervalMinutes)
+- Bản đã chọn Để sau không hỏi lại khi kiểm tra định kỳ, chỉ hiện nút Có bản mới
+
 ## 1.3.1 – 2026-12-10
 
 - Bản thử nghiệm kiểm tra chức năng tự cập nhật
