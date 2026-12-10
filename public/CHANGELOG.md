@@ -1,0 +1,39 @@
+﻿# Lịch sử phiên bản
+
+Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
+
+## 1.3.0 – 2026-12-10
+
+- Thêm tự cập nhật: tự kiểm tra bản mới khi mở ứng dụng, nút Cập nhật, tải và cài rồi tự mở lại
+- Thêm quy tắc kiểm tra XML1, XML3 theo chuẩn dữ liệu đầu ra (mã DVKT không có trong danh mục, tên DVKT sai so với cổng giám định, đơn giá BH lớn hơn danh mục, sai định dạng ngày)
+- Kiểm tra lỗi XML: ẩn quy tắc không có lỗi, thu gọn mục Quy tắc, cửa sổ rộng hơn, sao chép được dòng thông báo
+- Xuất Excel XML1 các hồ sơ lỗi: chọn hồ sơ, lọc theo lỗi, cột T_BHTT và tổng tiền
+- Nạp đủ 15 bảng XML, lọc theo cột trên XML4 và XML5
+- Sao chép ô trong danh sách tra cứu
+
+## 1.2.0 – 2026-12-09
+
+- Thêm Kiểm tra lỗi XML theo file quy tắc (thiếu mã máy, mã máy không tồn tại trong danh mục thiết bị bảng 06/TT12), sửa mã máy từ dòng lỗi
+- Kiểm tra lỗi XML và Sửa hàng loạt bắt buộc Tìm kiếm trước, phạm vi cố định theo lần tìm, dùng lại chuỗi MA_LK không gọi lại danh sách
+- Cửa sổ kiểm tra không chặn màn hình chính: bấm đúp dòng lỗi để lọc Mã LK, bấm đúp ô Giá trị hiện tại để mở Sửa hàng loạt điền sẵn bảng, trường, giá trị
+- Thêm cơ sở Cổng giám định BHYT (đăng nhập, học thao tác)
+- Thêm Xuất excel và đồng bộ danh mục thiết bị bảng 06/TT12 từ cổng giám định (kiểm tra file và mã cơ sở trước khi thay, thay an toàn)
+- Thêm ô lọc theo cột trên thẻ XML2 và XML3, giữ điều kiện lọc khi chuyển hồ sơ
+- Sao chép ô, dòng, Mã LK trong bảng kết quả kiểm tra
+- Đổi tên nút Trang HIS thành Trình duyệt web
+
+## 1.1.1 – 2026-12-09
+
+- Bộ cài tự gỡ bản cũ rồi cài bản mới (sao lưu appsettings.json và danh mục vào %LOCALAPPDATA%\VnptHisXml130\backup, giữ lại danh mục đã nạp)
+- cấu hình mới thay cấu hình cũ
+
+## 1.1.0 – 2026-12-09
+
+- Thêm Học thao tác (ghi request, payload và phản hồi, có chế độ ghi đầy đủ dữ liệu)
+- Thêm Gỡ duyệt BHYT và kế toán (đọc dữ liệu, kiểm tra điều kiện, đọc lại xác nhận, không tự gửi lại lệnh ghi)
+- Thêm trang Cài đặt: bật/tắt lệnh ghi và chọn nguồn KHOAID/PHONGID
+
+## 1.0.0 – 2026-12-09
+
+- (chưa ghi chú)
+
