@@ -2,6 +2,10 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.3.4 – 2026-12-10
+
+- Thêm Xuất Excel XML3 và XML4 trên màn hình Kiểm tra lỗi XML: mỗi dòng ghi lỗi của chính dòng (LOI_PHAT_HIEN) và lỗi của hồ sơ (LOI_HO_SO)
+
 ## 1.3.3 – 2026-12-10
 
 - Danh sách tìm được tự sắp xếp theo NGAY_GUI, mới nhất lên đầu

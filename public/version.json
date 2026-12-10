@@ -1,13 +1,13 @@
 {
-    "version":  "1.3.3",
+    "version":  "1.3.4",
     "date":  "2026-12-10",
-    "file":  "VnptHisXml130-Setup-1.3.3.zip",
-    "sha256":  "E7A6C1F9EDADEF0E1F00CF4B6ED601930A7CF1D70C030F38EC0F61CE85F0491E",
-    "size":  50367718,
-    "installer":  "VnptHisXml130-Setup-1.3.3.exe",
-    "installerSha256":  "0DF279C4B4B32DE2BEC4B5FCAC9F815DC926A265758E0CA1A9EDF3A36712828C",
+    "file":  "VnptHisXml130-Setup-1.3.4.zip",
+    "sha256":  "DC40EBC07E5EF67DC7D002019F25349CF4CDCC100F43C87A9D623DE354707047",
+    "size":  50369370,
+    "installer":  "VnptHisXml130-Setup-1.3.4.exe",
+    "installerSha256":  "939B5B92E4988BCDA80225610E2AB0EA752AD3A185F844F273F1381FA004E42A",
     "mandatory":  false,
     "notes":  [
-                  "Danh sách tìm được tự sắp xếp theo NGAY_GUI, mới nhất lên đầu"
+                  "Thêm Xuất Excel XML3 và XML4 trên màn hình Kiểm tra lỗi XML: mỗi dòng ghi lỗi của chính dòng (LOI_PHAT_HIEN) và lỗi của hồ sơ (LOI_HO_SO)"
               ]
 }
