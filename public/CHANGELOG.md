@@ -2,6 +2,10 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.3.3 – 2026-12-10
+
+- Danh sách tìm được tự sắp xếp theo NGAY_GUI, mới nhất lên đầu
+
 ## 1.3.2 – 2026-12-10
 
 - Tự kiểm tra cập nhật lại mỗi 30 phút khi đang mở ứng dụng (Update.CheckIntervalMinutes)
