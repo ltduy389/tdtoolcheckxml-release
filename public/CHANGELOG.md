@@ -2,6 +2,10 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.3.1 – 2026-12-10
+
+- Bản thử nghiệm kiểm tra chức năng tự cập nhật
+
 ## 1.3.0 – 2026-12-10
 
 - Thêm tự cập nhật: tự kiểm tra bản mới khi mở ứng dụng, nút Cập nhật, tải và cài rồi tự mở lại
