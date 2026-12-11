@@ -2,6 +2,18 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.5.0 – 2026-12-11
+
+- Thêm Quản lý Danh mục máy CLS HIS: lấy danh mục máy từ HIS, khóa/mở từng máy hoặc chọn tất cả (đọc lại để xác minh), đối chiếu danh mục 06/TT12 với bộ lọc Tồn tại/Không tồn tại, sao chép ô
+- Khóa/mở được máy có MAMAY3176 rỗng và máy đang gán một mã khoa
+- Thêm nút Tài khoản…: lưu USER/PASS theo cơ sở (mã hóa DPAPI) và tự điền vào trang đăng nhập
+- tự tải lại trang đăng nhập khi thiếu cookie SESSIONID
+- Màn hình Kiểm tra lỗi XML: lưu Bật/tắt từng quy tắc
+- thêm ô tìm quy tắc và tìm trong kết quả
+- Nhật ký gỡ duyệt
+- sửa quy tắc thực hiện y lệnh thuốc trước ngày ra y lệnh
+- thêm cột NGAY_YL
+
 ## 1.4.0 – 2026-12-10
 
 - Thêm quy tắc logic thời gian XML1–XML4: thứ tự vào/vào nội trú/ra viện, NGAY_YL/NGAY_TH_YL/NGAY_KQ, kết quả CLS trước giờ ra viện, công khám dưới 5 phút

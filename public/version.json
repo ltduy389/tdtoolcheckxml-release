@@ -1,15 +1,21 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.5.0",
     "date":  "2026-12-11",
-    "file":  "VnptHisXml130-Setup-1.4.0.zip",
-    "sha256":  "5C72CEC4BC63054904C22E9E26F5D7A6E0069C466D7AEEE35FB5BD536DD92B2C",
-    "size":  50375451,
-    "installer":  "VnptHisXml130-Setup-1.4.0.exe",
-    "installerSha256":  "F5103F7EEAF728FF60A34B6FE286C32989B3E49DE13C05621578501D5AA861CF",
+    "file":  "VnptHisXml130-Setup-1.5.0.zip",
+    "sha256":  "211CA53F6BED21AAD40101F77121481F7390E93642E772EA28DD3241C8EADDFD",
+    "size":  50401111,
+    "installer":  "VnptHisXml130-Setup-1.5.0.exe",
+    "installerSha256":  "383DAF80CE9AF7B9AE98C27EFD143420B4A328B8D4E48C29FBDACF9053444EEF",
     "mandatory":  false,
     "notes":  [
-                  "Thêm quy tắc logic thời gian XML1–XML4: thứ tự vào/vào nội trú/ra viện, NGAY_YL/NGAY_TH_YL/NGAY_KQ, kết quả CLS trước giờ ra viện, công khám dưới 5 phút",
-                  "Kiểm tra định dạng NGAY_SINH, hạn thẻ, NGAY_TTOAN, NAM_NAM_LIEN_TUC, NGAY_TAI_KHAM, XML4.NGAY_KQ",
-                  "Thêm nút Xuất Excel quy tắc trên màn hình Kiểm tra lỗi XML"
+                  "Thêm Quản lý Danh mục máy CLS HIS: lấy danh mục máy từ HIS, khóa/mở từng máy hoặc chọn tất cả (đọc lại để xác minh), đối chiếu danh mục 06/TT12 với bộ lọc Tồn tại/Không tồn tại, sao chép ô",
+                  "Khóa/mở được máy có MAMAY3176 rỗng và máy đang gán một mã khoa",
+                  "Thêm nút Tài khoản…: lưu USER/PASS theo cơ sở (mã hóa DPAPI) và tự điền vào trang đăng nhập",
+                  "tự tải lại trang đăng nhập khi thiếu cookie SESSIONID",
+                  "Màn hình Kiểm tra lỗi XML: lưu Bật/tắt từng quy tắc",
+                  "thêm ô tìm quy tắc và tìm trong kết quả",
+                  "Nhật ký gỡ duyệt",
+                  "sửa quy tắc thực hiện y lệnh thuốc trước ngày ra y lệnh",
+                  "thêm cột NGAY_YL"
               ]
 }
