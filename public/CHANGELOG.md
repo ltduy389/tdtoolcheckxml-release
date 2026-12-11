@@ -2,6 +2,12 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.4.0 – 2026-12-10
+
+- Thêm quy tắc logic thời gian XML1–XML4: thứ tự vào/vào nội trú/ra viện, NGAY_YL/NGAY_TH_YL/NGAY_KQ, kết quả CLS trước giờ ra viện, công khám dưới 5 phút
+- Kiểm tra định dạng NGAY_SINH, hạn thẻ, NGAY_TTOAN, NAM_NAM_LIEN_TUC, NGAY_TAI_KHAM, XML4.NGAY_KQ
+- Thêm nút Xuất Excel quy tắc trên màn hình Kiểm tra lỗi XML
+
 ## 1.3.4 – 2026-12-10
 
 - Thêm Xuất Excel XML3 và XML4 trên màn hình Kiểm tra lỗi XML: mỗi dòng ghi lỗi của chính dòng (LOI_PHAT_HIEN) và lỗi của hồ sơ (LOI_HO_SO)

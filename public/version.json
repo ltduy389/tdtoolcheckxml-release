@@ -1,13 +1,15 @@
 {
-    "version":  "1.3.4",
-    "date":  "2026-12-10",
-    "file":  "VnptHisXml130-Setup-1.3.4.zip",
-    "sha256":  "DC40EBC07E5EF67DC7D002019F25349CF4CDCC100F43C87A9D623DE354707047",
-    "size":  50369370,
-    "installer":  "VnptHisXml130-Setup-1.3.4.exe",
-    "installerSha256":  "939B5B92E4988BCDA80225610E2AB0EA752AD3A185F844F273F1381FA004E42A",
+    "version":  "1.4.0",
+    "date":  "2026-12-11",
+    "file":  "VnptHisXml130-Setup-1.4.0.zip",
+    "sha256":  "5C72CEC4BC63054904C22E9E26F5D7A6E0069C466D7AEEE35FB5BD536DD92B2C",
+    "size":  50375451,
+    "installer":  "VnptHisXml130-Setup-1.4.0.exe",
+    "installerSha256":  "F5103F7EEAF728FF60A34B6FE286C32989B3E49DE13C05621578501D5AA861CF",
     "mandatory":  false,
     "notes":  [
-                  "Thêm Xuất Excel XML3 và XML4 trên màn hình Kiểm tra lỗi XML: mỗi dòng ghi lỗi của chính dòng (LOI_PHAT_HIEN) và lỗi của hồ sơ (LOI_HO_SO)"
+                  "Thêm quy tắc logic thời gian XML1–XML4: thứ tự vào/vào nội trú/ra viện, NGAY_YL/NGAY_TH_YL/NGAY_KQ, kết quả CLS trước giờ ra viện, công khám dưới 5 phút",
+                  "Kiểm tra định dạng NGAY_SINH, hạn thẻ, NGAY_TTOAN, NAM_NAM_LIEN_TUC, NGAY_TAI_KHAM, XML4.NGAY_KQ",
+                  "Thêm nút Xuất Excel quy tắc trên màn hình Kiểm tra lỗi XML"
               ]
 }
