@@ -2,6 +2,11 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.7.0 – 2026-12-14
+
+- Thêm Xuất excel và đồng bộ danh mục nhân viên y tế từ cổng giám định (dùng chung mã cơ sở, kiểm tra file trước khi thay)
+- Thêm quy tắc nằm ghép giường chưa khai tỷ lệ thanh toán (XML3 MA_NHOM 15, toán tử bedShareInRun)
+
 ## 1.6.0 – 2026-12-12
 
 - Thêm quy tắc người chỉ định/kê y lệnh không phải bác sĩ (XML2, XML3)

@@ -1,21 +1,14 @@
 {
-    "version":  "1.6.0",
-    "date":  "2026-12-12",
-    "file":  "VnptHisXml130-Setup-1.6.0.zip",
-    "sha256":  "E733A774BFC4F89FEE40E1516BBF9C04731132668A12C1D18A3312561AC6647C",
-    "size":  50412314,
-    "installer":  "VnptHisXml130-Setup-1.6.0.exe",
-    "installerSha256":  "A8436DFDEFB820D8D3E0B59F757B0E0C19C69DFC35B7AC9FE56A26F3BEB559AF",
+    "version":  "1.7.0",
+    "date":  "2026-12-14",
+    "file":  "VnptHisXml130-Setup-1.7.0.zip",
+    "sha256":  "6E8EF79EDF13ADD9948948F9DF4A3814B667D243AE7F49A505DA2C4C44DF115D",
+    "size":  50428596,
+    "installer":  "VnptHisXml130-Setup-1.7.0.exe",
+    "installerSha256":  "6E3CC31D86FB599AB617220BE1EBFC20D42490BE3D9EC20A1E211FEFCD1025FB",
     "mandatory":  false,
     "notes":  [
-                  "Thêm quy tắc người chỉ định/kê y lệnh không phải bác sĩ (XML2, XML3)",
-                  "Thêm quy tắc tổng số lượng giường nội trú lớn hơn số ngày điều trị (chỉ MA_LOAI_KCB 3)",
-                  "Thêm quy tắc sai mã loại KCB nội trú dưới 4 tiếng",
-                  "Thêm quy tắc kê giường vào loại KCB nội trú dưới 4 tiếng (MA_LOAI_KCB 9)",
-                  "Thêm quy tắc thời gian sử dụng giường dưới 4 tiếng",
-                  "Thêm quy tắc sai số ngày điều trị nội trú XML1",
-                  "Thêm quy tắc trùng thời gian sử dụng máy CLS giữa các hồ sơ (bỏ nhóm 1)",
-                  "Thêm quy tắc một nhân viên thực hiện nhiều y lệnh trùng thời gian trên nhiều bệnh nhân (bỏ nhóm 1, VTYT, giường)",
-                  "Danh sách lỗi thêm cột TEN_DICH_VU, TEN_THUOC, XML1.NGAY_VAO, XML1.NGAY_RA, NGAY_TH_YL"
+                  "Thêm Xuất excel và đồng bộ danh mục nhân viên y tế từ cổng giám định (dùng chung mã cơ sở, kiểm tra file trước khi thay)",
+                  "Thêm quy tắc nằm ghép giường chưa khai tỷ lệ thanh toán (XML3 MA_NHOM 15, toán tử bedShareInRun)"
               ]
 }
