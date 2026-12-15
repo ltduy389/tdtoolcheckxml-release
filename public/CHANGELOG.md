@@ -2,6 +2,11 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.9.0 – 2026-12-15
+
+- Kiểm tra lỗi XML: chỉ lỗi Mã máy không tồn tại trong danh mục thiết bị 06/TT12 mới bấm đúp ô Giá trị hiện tại để sang Sửa hàng loạt
+- Sửa hàng loạt: trường thay thế mặc định bằng trường tìm kiếm, chọn sẵn ngay khi mở và đi theo khi đổi trường tìm kiếm
+
 ## 1.8.0 – 2026-12-15
 
 - Xuất Excel XML3 và XML4 thêm cột MA_BN (lấy từ XML1) ngay sau MA_LK

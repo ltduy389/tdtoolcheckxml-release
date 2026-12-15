@@ -1,14 +1,14 @@
 {
-    "version":  "1.8.0",
+    "version":  "1.9.0",
     "date":  "2026-12-15",
-    "file":  "VnptHisXml130-Setup-1.8.0.zip",
-    "sha256":  "C70DAF6FF334743FF5BE3F9B490B00AFD5D0E24591BBF57960B647BBBF26FC9A",
-    "size":  50428902,
-    "installer":  "VnptHisXml130-Setup-1.8.0.exe",
-    "installerSha256":  "8492641B8F86F41AD4966C36037C67DC394CBD78770DC589231A49C6BAF1D558",
+    "file":  "VnptHisXml130-Setup-1.9.0.zip",
+    "sha256":  "E2EBBE8CE7CF61814AE9A1E0B882C5F660E27A48E38BB19296F6742C9D7542E6",
+    "size":  50429484,
+    "installer":  "VnptHisXml130-Setup-1.9.0.exe",
+    "installerSha256":  "72D9A29E1E1B2C47D98D24B4F9C060D81D6E1A5CB1498E56BFB43767716FBF08",
     "mandatory":  false,
     "notes":  [
-                  "Xuất Excel XML3 và XML4 thêm cột MA_BN (lấy từ XML1) ngay sau MA_LK",
-                  "Xuất Excel XML3 và XML4 chỉ gồm các dòng bị lỗi theo ô Lỗi cần xuất, không còn xuất toàn bộ dòng của hồ sơ"
+                  "Kiểm tra lỗi XML: chỉ lỗi Mã máy không tồn tại trong danh mục thiết bị 06/TT12 mới bấm đúp ô Giá trị hiện tại để sang Sửa hàng loạt",
+                  "Sửa hàng loạt: trường thay thế mặc định bằng trường tìm kiếm, chọn sẵn ngay khi mở và đi theo khi đổi trường tìm kiếm"
               ]
 }
