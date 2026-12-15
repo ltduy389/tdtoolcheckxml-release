@@ -1,14 +1,14 @@
 {
-    "version":  "1.7.0",
-    "date":  "2026-12-14",
-    "file":  "VnptHisXml130-Setup-1.7.0.zip",
-    "sha256":  "6E8EF79EDF13ADD9948948F9DF4A3814B667D243AE7F49A505DA2C4C44DF115D",
-    "size":  50428596,
-    "installer":  "VnptHisXml130-Setup-1.7.0.exe",
-    "installerSha256":  "6E3CC31D86FB599AB617220BE1EBFC20D42490BE3D9EC20A1E211FEFCD1025FB",
+    "version":  "1.8.0",
+    "date":  "2026-12-15",
+    "file":  "VnptHisXml130-Setup-1.8.0.zip",
+    "sha256":  "C70DAF6FF334743FF5BE3F9B490B00AFD5D0E24591BBF57960B647BBBF26FC9A",
+    "size":  50428902,
+    "installer":  "VnptHisXml130-Setup-1.8.0.exe",
+    "installerSha256":  "8492641B8F86F41AD4966C36037C67DC394CBD78770DC589231A49C6BAF1D558",
     "mandatory":  false,
     "notes":  [
-                  "Thêm Xuất excel và đồng bộ danh mục nhân viên y tế từ cổng giám định (dùng chung mã cơ sở, kiểm tra file trước khi thay)",
-                  "Thêm quy tắc nằm ghép giường chưa khai tỷ lệ thanh toán (XML3 MA_NHOM 15, toán tử bedShareInRun)"
+                  "Xuất Excel XML3 và XML4 thêm cột MA_BN (lấy từ XML1) ngay sau MA_LK",
+                  "Xuất Excel XML3 và XML4 chỉ gồm các dòng bị lỗi theo ô Lỗi cần xuất, không còn xuất toàn bộ dòng của hồ sơ"
               ]
 }

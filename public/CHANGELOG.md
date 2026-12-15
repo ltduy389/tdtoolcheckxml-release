@@ -2,6 +2,11 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.8.0 – 2026-12-15
+
+- Xuất Excel XML3 và XML4 thêm cột MA_BN (lấy từ XML1) ngay sau MA_LK
+- Xuất Excel XML3 và XML4 chỉ gồm các dòng bị lỗi theo ô Lỗi cần xuất, không còn xuất toàn bộ dòng của hồ sơ
+
 ## 1.7.0 – 2026-12-14
 
 - Thêm Xuất excel và đồng bộ danh mục nhân viên y tế từ cổng giám định (dùng chung mã cơ sở, kiểm tra file trước khi thay)
