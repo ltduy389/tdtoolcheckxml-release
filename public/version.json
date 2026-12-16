@@ -1,14 +1,15 @@
 {
-    "version":  "1.10.0",
+    "version":  "1.11.0",
     "date":  "2026-12-16",
-    "file":  "VnptHisXml130-Setup-1.10.0.zip",
-    "sha256":  "62CD4F2C93413FB41DEFF2BF266A8183A497DB176F848E9879F48AFB2AF8623A",
-    "size":  50432432,
-    "installer":  "VnptHisXml130-Setup-1.10.0.exe",
-    "installerSha256":  "25C71FD759219DDBE2D95E3548EBD5898D6D2859C8809FEDA014EC1EF7FAAB5C",
+    "file":  "VnptHisXml130-Setup-1.11.0.zip",
+    "sha256":  "1BB02811CADBE431E2D7E643FDD744EF56036C7FA2C10A69BF03F0F5FAA19C92",
+    "size":  50434949,
+    "installer":  "VnptHisXml130-Setup-1.11.0.exe",
+    "installerSha256":  "3F89CB4C90430DB6E0A93CBDEBB502042E272177BDD4B7711B882D48CE806AB5",
     "mandatory":  false,
     "notes":  [
-                  "Quản lý Danh mục máy CLS HIS: thêm bộ lọc Có trong DM 06/TT12, chưa có trên HIS",
-                  "Xuất Excel danh sách mã máy chưa có trên HIS, đủ 18 cột của DM 06/TT12"
+                  "Tra cứu: tìm nhiều mã hồ sơ một lần bằng cách dán danh sách (copy cột Excel) vào ô Mã hồ sơ hoặc gõ các mã cách nhau bằng dấu phẩy",
+                  "Tra cứu: nút Nạp file để nạp danh sách mã hồ sơ từ cột A của file Excel",
+                  "Mã không tìm thấy trong khoảng ngày được liệt kê ở dòng trạng thái"
               ]
 }

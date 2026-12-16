@@ -2,6 +2,12 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.11.0 – 2026-12-16
+
+- Tra cứu: tìm nhiều mã hồ sơ một lần bằng cách dán danh sách (copy cột Excel) vào ô Mã hồ sơ hoặc gõ các mã cách nhau bằng dấu phẩy
+- Tra cứu: nút Nạp file để nạp danh sách mã hồ sơ từ cột A của file Excel
+- Mã không tìm thấy trong khoảng ngày được liệt kê ở dòng trạng thái
+
 ## 1.10.0 – 2026-12-16
 
 - Quản lý Danh mục máy CLS HIS: thêm bộ lọc Có trong DM 06/TT12, chưa có trên HIS
