@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.0",
-    "date":  "2026-12-15",
-    "file":  "VnptHisXml130-Setup-1.9.0.zip",
-    "sha256":  "E2EBBE8CE7CF61814AE9A1E0B882C5F660E27A48E38BB19296F6742C9D7542E6",
-    "size":  50429484,
-    "installer":  "VnptHisXml130-Setup-1.9.0.exe",
-    "installerSha256":  "72D9A29E1E1B2C47D98D24B4F9C060D81D6E1A5CB1498E56BFB43767716FBF08",
+    "version":  "1.10.0",
+    "date":  "2026-12-16",
+    "file":  "VnptHisXml130-Setup-1.10.0.zip",
+    "sha256":  "62CD4F2C93413FB41DEFF2BF266A8183A497DB176F848E9879F48AFB2AF8623A",
+    "size":  50432432,
+    "installer":  "VnptHisXml130-Setup-1.10.0.exe",
+    "installerSha256":  "25C71FD759219DDBE2D95E3548EBD5898D6D2859C8809FEDA014EC1EF7FAAB5C",
     "mandatory":  false,
     "notes":  [
-                  "Kiểm tra lỗi XML: chỉ lỗi Mã máy không tồn tại trong danh mục thiết bị 06/TT12 mới bấm đúp ô Giá trị hiện tại để sang Sửa hàng loạt",
-                  "Sửa hàng loạt: trường thay thế mặc định bằng trường tìm kiếm, chọn sẵn ngay khi mở và đi theo khi đổi trường tìm kiếm"
+                  "Quản lý Danh mục máy CLS HIS: thêm bộ lọc Có trong DM 06/TT12, chưa có trên HIS",
+                  "Xuất Excel danh sách mã máy chưa có trên HIS, đủ 18 cột của DM 06/TT12"
               ]
 }

@@ -2,6 +2,11 @@
 
 Mỗi mục là một bộ cài trong publish\installer. Dùng build.ps1 -Bump để thêm mục mới.
 
+## 1.10.0 – 2026-12-16
+
+- Quản lý Danh mục máy CLS HIS: thêm bộ lọc Có trong DM 06/TT12, chưa có trên HIS
+- Xuất Excel danh sách mã máy chưa có trên HIS, đủ 18 cột của DM 06/TT12
+
 ## 1.9.0 – 2026-12-15
 
 - Kiểm tra lỗi XML: chỉ lỗi Mã máy không tồn tại trong danh mục thiết bị 06/TT12 mới bấm đúp ô Giá trị hiện tại để sang Sửa hàng loạt
